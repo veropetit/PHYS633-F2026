@@ -90,3 +90,6 @@ parts:
     - file: L24-RadiationPressure/README.md
       sections:
       - file: L24-RadiationPressure/Slides.md
+    - file: L25-Evolution/README.md
+      sections:
+      - file: L25-Evolution/Slides.md
