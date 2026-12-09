@@ -34,7 +34,7 @@ jobs:
     #    python-version: 3.12
     #    auto-activate-base: false
 
-    # VP: I could just hardcode the package, but it might be useful for later
+    # VP:  I could just hardcode the package, but it might be useful for later
     # to have the requirements in a file
     - name: Install dependencies
       run: |
